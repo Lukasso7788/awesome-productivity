@@ -70,7 +70,8 @@ Tools for focus, time tracking, and productivity optimization.
 
 - [Clockify](https://clockify.me/) — Time tracking platform.
 - [Forest](https://www.forestapp.cc/) — Focus and distraction reduction application.
-- [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices. - [MySession](https://mysession.club) — Online body doubling platform for timed focus sessions alongside others.
+- [MyOnlineFocus](https://myonlinefocus.top/) — Free, no-signup browser focus toolkit featuring customizable Pomodoro, 52/17, 50/10, and Tabata timers, ambient sounds, and planning matrices.
+- [MySession](https://mysession.club) — Online body doubling platform for timed focus sessions alongside others.
 - [Pomofocus](https://pomofocus.io/) — Pomodoro technique timer.
 - [RescueTime](https://www.rescuetime.com/) — Productivity analytics and focus tracking.
 - [Toggl Track](https://toggl.com/track/) — Time tracking and reporting.
